@@ -1,0 +1,90 @@
+:root{
+  --ink:#1b2a33; --muted:#5b6b75; --paper:#f7f9fa; --card:#ffffff;
+  --brand:#1f6f78; --brand-dark:#154e55; --accent:#c8553d; --line:#d5dee3;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
+a{color:inherit}
+
+/* HEADER & NAV */
+header{background:var(--brand-dark);color:#fff}
+.header-inner{max-width:1000px;margin:0 auto;padding:18px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-weight:700;font-size:1.15rem}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+nav a{display:block;padding:8px 14px;text-decoration:none;border-radius:4px;color:#e3f0f2}
+nav a:hover{background:rgba(255,255,255,.15)}
+nav a.active{background:#fff;color:var(--brand-dark);font-weight:600}
+
+/* MAIN */
+main{max-width:1000px;margin:0 auto;padding:36px 20px 56px}
+h1{font-size:2rem;margin-bottom:10px}
+h2{font-size:1.4rem;margin:28px 0 10px}
+p{margin-bottom:12px;max-width:70ch}
+.lead{color:var(--muted);font-size:1.1rem}
+
+/* HOME */
+.hero{background:var(--brand);color:#fff;padding:56px 36px;border-radius:8px;margin-bottom:28px}
+.hero h1{font-size:2.6rem}
+.hero p{color:#e3f0f2}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 22px;border:0;border-radius:4px;text-decoration:none;font-size:1rem;cursor:pointer}
+.btn:hover{background:#a8432e}
+.info-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+.info-list div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);padding:16px;border-radius:4px}
+.info-list strong{display:block;margin-bottom:4px}
+
+/* PEMBICARA / PROFIL PEMANDU */
+.speaker{display:flex;gap:22px;background:var(--card);border:1px solid var(--line);padding:20px;border-radius:6px;margin-bottom:18px}
+.speaker img{width:150px;height:150px;object-fit:cover;border-radius:6px;flex-shrink:0}
+.speaker h2{margin:0 0 4px}
+.speaker .meta{color:var(--muted);font-size:.95rem;margin-bottom:8px}
+.speaker ul{margin-left:20px}
+
+/* TABEL JADWAL */
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{border:1px solid var(--line);padding:12px 14px;text-align:left}
+th{background:var(--brand);color:#fff;text-align:center}
+tbody tr:nth-child(even){background:#eef4f6}
+td:first-child,td:nth-child(4){text-align:center}
+
+/* DOKUMENTASI / GALERI */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:24px}
+figure{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+figure img{width:100%;height:220px;object-fit:cover;display:block}
+figcaption{padding:10px 14px;color:var(--muted);font-size:.95rem}
+video{width:100%;height:auto;border-radius:6px;background:#000;display:block}
+
+/* FORM */
+form{background:var(--card);border:1px solid var(--line);padding:26px;border-radius:6px;max-width:720px}
+.field{margin-bottom:18px}
+label,legend{display:block;font-weight:600;margin-bottom:6px}
+input[type=text],input[type=email],input[type=tel],input[type=number],select,textarea{width:100%;padding:10px 12px;border:1px solid #aebcc4;border-radius:4px;font:inherit}
+input:focus,select:focus,textarea:focus,.btn:focus,nav a:focus{outline:3px solid #8cc7ce;outline-offset:1px}
+fieldset{border:0}
+.radio-row label{display:inline-block;font-weight:400;margin-right:18px}
+
+/* FOOTER */
+footer{background:var(--ink);color:#c9d4da;text-align:center;padding:22px 20px;font-size:.92rem}
+
+@media(max-width:600px){
+  .speaker{flex-direction:column}
+  .hero h1{font-size:2rem}
+}
+
+/* PROFIL */
+table.plain{width:auto;background:transparent;border-collapse:collapse}
+table.plain th,table.plain td{border:0;padding:4px 10px 4px 0;background:transparent;color:var(--ink);text-align:left}
+table.plain th{font-weight:600}
+main ul{margin-left:22px}
+
+/* FORM TABEL (COLSPAN) */
+.form-table{width:100%}
+.form-table th{background:var(--brand);color:#fff}
+.form-table td{vertical-align:top}
+.form-table td:first-child{width:32%;font-weight:600;text-align:left}
+.form-table tbody tr:nth-child(even){background:transparent}
+.form-table label{margin-bottom:0}
+label.inline{display:block;font-weight:400;margin-bottom:6px}
+.form-table td.aksi{text-align:center}
+.btn-reset{background:var(--muted);margin-left:8px}
+.btn-reset:hover{background:#44525b}

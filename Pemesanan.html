@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran | Pusat Informasi Pariwisata Daerah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">Pusat Informasi Pariwisata Daerah</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Pemandu_wisata.html">Pemandu Wisata</a></li>
+          <li><a href="Jadwal.html">Jadwal</a></li>
+          <li><a href="Galeri.html">Galeri</a></li>
+          <li><a href="Pemesanan.html" class="active">Pendaftaran</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Pendaftaran</h1>
+    <p class="lead">Isi formulir berikut dengan data yang benar.</p>
+
+    <form action="#" method="post">
+      <table class="form-table">
+        <tr>
+          <th colspan="2">Formulir Pendaftaran</th>
+        </tr>
+
+        <tr>
+          <td><label for="nama">Nama Lengkap</label></td>
+          <td><input type="text" id="nama" name="nama" required></td>
+        </tr>
+
+        <tr>
+          <td><label for="email">Email</label></td>
+          <td><input type="email" id="email" name="email" required></td>
+        </tr>
+
+        <tr>
+          <td><label for="telepon">Nomor Telepon</label></td>
+          <td><input type="tel" id="telepon" name="telepon" required></td>
+        </tr>
+
+        <tr>
+          <td>Jenis Kelamin</td>
+          <td>
+            <label class="inline">
+              <input type="radio" name="jk" value="Perempuan" required> Perempuan
+            </label>
+            <label class="inline">
+              <input type="radio" name="jk" value="Laki-laki"> Laki-laki
+            </label>
+          </td>
+        </tr>
+
+        <tr>
+          <td><label for="paket">Paket</label></td>
+          <td><input type="text" id="paket" name="paket" required></td>
+        </tr>
+
+        <tr>
+          <td><label for="peserta">Jumlah Peserta</label></td>
+          <td><input type="number" id="peserta" name="peserta" min="1" required></td>
+        </tr>
+
+        <tr>
+          <td><label for="catatan">Catatan</label></td>
+          <td><textarea id="catatan" name="catatan" rows="4" placeholder="Masukkan catatan"></textarea></td>
+        </tr>
+
+        <tr>
+          <td colspan="2">
+            <label class="inline">
+              <input type="checkbox" name="setuju" value="ya" required> Saya menyatakan bahwa data di atas sudah benar.
+            </label>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" class="aksi">
+            <button type="submit" class="btn">Simpan</button>
+            <button type="reset" class="btn btn-reset">Reset</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; Copyright 2026 Pusat Informasi Pariwisata Daerah</p>
+  </footer>
+</body>
+</html>
